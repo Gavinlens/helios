@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Helios Intelligence</title>
+<style>
+body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+    background:#0b0f1a;
+    color:#fff;
+}
+header{
+    padding:20px;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+.search{
+    width:300px;
+    padding:8px;
+    border-radius:6px;
+    border:none;
+}
+.container{
+    display:flex;
+}
+.sidebar{
+    width:220px;
+    background:#0f172a;
+    height:100vh;
+    padding:20px;
+}
+.sidebar div{
+    margin-bottom:15px;
+    cursor:pointer;
+    opacity:0.8;
+}
+.sidebar div:hover{
+    opacity:1;
+}
+.content{
+    flex:1;
+    padding:30px;
+}
+.card{
+    background:#111827;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+.news-score{
+    color:#facc15;
+    font-weight:bold;
+}
+.timeline{
+    border-left:2px solid #334155;
+    padding-left:15px;
+}
+.timeline div{
+    margin-bottom:10px;
+}
+.progress-bar{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+}
+.progress{
+    width:40%;
+    background:#facc15;
+    padding:6px;
+    text-align:center;
+    font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🌞 Helios Intelligence</div>
+<input class="search" placeholder="搜索新闻 / 学科 / 事件...">
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+<div>📰 新闻宇宙</div>
+<div>📚 深度解析</div>
+<div>⏳ 时间线</div>
+<div>🎓 学科体系</div>
+<div>📊 影响指数</div>
+</div>
+
+<div class="content">
+
+<div class="card">
+<h2>全球半导体政策升级</h2>
+<p>Helios Impact Score: <span class="news-score">87</span></p>
+<p>来源可靠度：92%</p>
+<p>AI解析：该政策将影响芯片出口、产业链重组以及科技股估值模型。</p>
+</div>
+
+<div class="card">
+<h3>事件时间线</h3>
+<div class="timeline">
+<div>2018 - 贸易限制初步提出</div>
+<div>2020 - 企业制裁扩大</div>
+<div>2023 - 技术禁令升级</div>
+<div>2026 - 当前政策变化</div>
+</div>
+</div>
+
+<div class="card">
+<h3>HIFI 学习路径</h3>
+<p>当前进度：</p>
+<div class="progress-bar">
+<div class="progress">40%</div>
+</div>
+<p>下一阶段：DAC与采样理论</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
